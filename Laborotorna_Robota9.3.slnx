@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Laborotorna_Robota9.3/Laborotorna_Robota9.3.vcxproj" />
+</Solution>
